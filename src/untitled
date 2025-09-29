@@ -1,0 +1,128 @@
+ <div className="col-lg-12">
+              <div className="swiper-container">
+                <Swiper
+                // Navigation,
+                  modules={[ Autoplay, EffectCoverflow]}
+                  // navigation
+                  autoplay={{ delay: 3000 }}
+                  loop={true}
+                  speed={800}
+                  effect="coverflow"
+                  grabCursor={true}
+                  centeredSlides={true}
+                  slidesPerView={3}
+                  coverflowEffect={{
+                    rotate: 0,
+                    stretch: 80,
+                    depth: 200,
+                    modifier: 1,
+                    slideShadows: false,
+                  }}
+                  className="mySwiper"
+                >
+                  <SwiperSlide>
+                    <div className="card__w">
+                      <div className="c_w_img">
+                        <img src={mp1} alt="" />
+                      </div>
+                      <div className="card__c">
+                        <p className="card_c_h">BASSASSIN QUEST PACK</p>
+                        <p className="title">FORTNITE</p>
+                        <div className="card-c-two">
+                          <p className="price">
+                            Price <span>Rs 1500</span>
+                          </p>
+                          <p className="more">Per Gift</p>
+                        </div>
+                      </div>
+                      {/* <div className="c_w_b"> */}
+                      <button className="d__btn">Buy Now</button>
+                      {/* </div> */}
+                    </div>
+                  </SwiperSlide>
+                  <SwiperSlide>
+                    <div className="card__w">
+                      <div className="c_w_img">
+                        <img src={mp1} alt="" />
+                      </div>
+                      <div className="card__c">
+                        <p className="card_c_h">BASSASSIN QUEST PACK</p>
+                        <p className="title">FORTNITE</p>
+                        <div className="card-c-two">
+                          <p className="price">
+                            Price <span>Rs 1500</span>
+                          </p>
+                          <p className="more">Per Gift</p>
+                        </div>
+                      </div>
+                      {/* <div className="c_w_b"> */}
+                      <button className="d__btn">Buy Now</button>
+                      {/* </div> */}
+                    </div>
+                  </SwiperSlide>
+                  <SwiperSlide>
+                    <div className="card__w">
+                      <div className="c_w_img">
+                        <img src={mp1} alt="" />
+                      </div>
+                      <div className="card__c">
+                        <p className="card_c_h">BASSASSIN QUEST PACK</p>
+                        <p className="title">FORTNITE</p>
+                        <div className="card-c-two">
+                          <p className="price">
+                            Price <span>Rs 1500</span>
+                          </p>
+                          <p className="more">Per Gift</p>
+                        </div>
+                      </div>
+                      {/* <div className="c_w_b"> */}
+                      <button className="d__btn">Buy Now</button>
+                      {/* </div> */}
+                    </div>
+                  </SwiperSlide>
+                  <SwiperSlide>
+                    <div className="card__w">
+                      <div className="c_w_img">
+                        <img src={mp1} alt="" />
+                      </div>
+                      <div className="card__c">
+                        <p className="card_c_h">BASSASSIN QUEST PACK</p>
+                        <p className="title">FORTNITE</p>
+                        <div className="card-c-two">
+                          <p className="price">
+                            Price <span>Rs 1500</span>
+                          </p>
+                          <p className="more">Per Gift</p>
+                        </div>
+                      </div>
+                      {/* <div className="c_w_b"> */}
+                      <button className="d__btn">Buy Now</button>
+                      {/* </div> */}
+                    </div>
+                  </SwiperSlide>
+                  <SwiperSlide>
+                    <div className="card__w">
+                      <div className="c_w_img">
+                        <img src={mp1} alt="" />
+                      </div>
+                      <div className="card__c">
+                        <p className="card_c_h">BASSASSIN QUEST PACK</p>
+                        <p className="title">FORTNITE</p>
+                        <div className="card-c-two">
+                          <p className="price">
+                            Price <span>Rs 1500</span>
+                          </p>
+                          <p className="more">Per Gift</p>
+                        </div>
+                      </div>
+                      {/* <div className="c_w_b"> */}
+                      <button className="d__btn">Buy Now</button>
+                      {/* </div> */}
+                    </div>
+                  </SwiperSlide>
+                </Swiper>
+              </div>
+
+              <div className="swiper-button-prev"></div>
+              <div className="swiper-button-next"></div>
+            </div>

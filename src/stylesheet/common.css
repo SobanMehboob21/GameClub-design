@@ -1,0 +1,95 @@
+@import url("https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900");
+
+* {
+  outline: none;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-weight: 400;
+  background-color: #fff;
+  font-family: "Nunito", sans-serif !important;
+  background-color: #f7f7f7;
+  background-image: url("../assest/main_bg[1].webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+a,
+span {
+  font-weight: 400;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+p,
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/*  */
+.main_padding {
+  padding: 40px 0;
+}
+.t__btn {
+  position: relative;
+  padding: 5px 30px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(#1c1c1c, #1c1c1c) padding-box,
+    /* inner bg */ linear-gradient(to right, #03d98d, #07a5d7) border-box; /* border gradient */
+  border: 2px solid transparent;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0px 20px 100px rgba(0, 204, 131, 0.3);
+}
+.t__btn:hover {
+  background: linear-gradient(to right, #03d98d, #07a5d7);
+}
+.d__btn {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 12px 60px;
+  border: 1px solid transparent;
+  box-shadow: 0px 20px 100px rgba(0, 204, 131, 0.3);
+  background: linear-gradient(to right, #03d98d, #07a5d7);
+  cursor: pointer;
+}
+.d__btn:hover {
+  color: #fff;
+  background: linear-gradient(#1c1c1c, #1c1c1c) padding-box,
+    /* inner bg */ linear-gradient(to right, #03d98d, #07a5d7) border-box; /* border gradient */
+}
+.main__heading {
+  font-size: 50px;
+  font-weight: bolder;
+  color: #ffffff;
+  margin: 0;
+}
+.main__p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #cdcfce;
+  margin: 0;
+}
+
+
+
+
+
+
